@@ -1,5 +1,6 @@
-import { AriaModalOverlayProps, AriaPopoverProps } from '@react-aria/overlays';
-import { OverlayTriggerState } from '@react-stately/overlays';
+import { AriaModalOverlayProps } from 'react-aria/useModalOverlay';
+import { AriaPopoverProps } from 'react-aria/usePopover';
+import { OverlayTriggerState } from 'react-stately/useOverlayTriggerState';
 import { OverlayProps } from '@react-types/overlays';
 import { HTMLAttributes, MutableRefObject, ReactNode } from 'react';
 

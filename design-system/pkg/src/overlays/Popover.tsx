@@ -1,5 +1,6 @@
-import { DismissButton, usePopover } from '@react-aria/overlays';
-import { useObjectRef } from '@react-aria/utils';
+import { DismissButton } from 'react-aria/Overlay';
+import { usePopover } from 'react-aria/usePopover';
+import { useObjectRef } from 'react-aria/useObjectRef';
 import { Axis } from '@react-types/overlays';
 import {
   forwardRef,

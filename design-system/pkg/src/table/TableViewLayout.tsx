@@ -1,7 +1,11 @@
 import { DropTarget } from '@react-types/shared';
 import { GridNode } from '@react-types/grid';
-import { LayoutInfo, Rect } from '@react-stately/virtualizer';
-import { LayoutNode, TableLayout } from '@react-stately/layout';
+import {
+  LayoutInfo,
+  Rect,
+  LayoutNode,
+  TableLayout,
+} from 'react-stately/useVirtualizerState';
 
 export class TableViewLayout<T> extends TableLayout<T> {
   private isLoading: boolean = false;

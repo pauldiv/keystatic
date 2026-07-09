@@ -9,7 +9,7 @@ import {
   parseZonedDateTime,
   toZoned,
 } from '@internationalized/date';
-import { useLocale } from '@react-aria/i18n';
+import { useLocale } from 'react-aria/I18nProvider';
 import { KeystarProvider } from '@keystar/ui/core';
 import { Flex } from '@keystar/ui/layout';
 import { Item, Picker, Section } from '@keystar/ui/picker';

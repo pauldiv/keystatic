@@ -1,5 +1,5 @@
-import { AriaListBoxOptions } from '@react-aria/listbox';
-import { ListState } from '@react-stately/list';
+import { AriaListBoxOptions } from 'react-aria/useListBox';
+import { ListState } from 'react-stately/useListState';
 import {
   AriaLabelingProps,
   AsyncLoadable,

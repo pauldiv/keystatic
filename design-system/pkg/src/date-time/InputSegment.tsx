@@ -1,5 +1,5 @@
-import { useDateSegment } from '@react-aria/datepicker';
-import { DateFieldState, DateSegment } from '@react-stately/datepicker';
+import { useDateSegment } from 'react-aria/useDateField';
+import { DateFieldState, DateSegment } from 'react-stately/useDateFieldState';
 import { DatePickerBase, DateValue } from '@react-types/datepicker';
 import React, { useRef } from 'react';
 

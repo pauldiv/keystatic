@@ -1,5 +1,5 @@
 import React, { HTMLAttributes, RefObject } from 'react';
-import { TooltipTriggerState } from '@react-stately/tooltip';
+import { TooltipTriggerState } from 'react-stately/useTooltipTriggerState';
 import { PositionProps } from '@react-types/overlays';
 
 import { RootStyleProps } from '@keystar/ui/style';

@@ -1,7 +1,7 @@
-import { useBreadcrumbItem } from '@react-aria/breadcrumbs';
-import { useLocale } from '@react-aria/i18n';
-import { useHover } from '@react-aria/interactions';
-import { mergeProps } from '@react-aria/utils';
+import { useBreadcrumbItem } from 'react-aria/useBreadcrumbs';
+import { useLocale } from 'react-aria/I18nProvider';
+import { useHover } from 'react-aria/useHover';
+import { mergeProps } from 'react-aria/mergeProps';
 import React, { Fragment, useMemo, useRef, ElementType } from 'react';
 
 import { Icon } from '@keystar/ui/icon';

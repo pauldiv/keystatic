@@ -1,8 +1,9 @@
-import { PressResponder } from '@react-aria/interactions';
-import { useLocalizedStringFormatter } from '@react-aria/i18n';
-import { HiddenSelect, useSelect } from '@react-aria/select';
-import { useLayoutEffect, useResizeObserver } from '@react-aria/utils';
-import { useSelectState } from '@react-stately/select';
+import { PressResponder } from 'react-aria/private/interactions/PressResponder';
+import { useLocalizedStringFormatter } from 'react-aria/useLocalizedStringFormatter';
+import { AriaSelectProps, HiddenSelect, useSelect } from 'react-aria/useSelect';
+import { useLayoutEffect } from 'react-aria/private/utils/useLayoutEffect';
+import { useResizeObserver } from 'react-aria/private/utils/useResizeObserver';
+import { useSelectState } from 'react-stately/useSelectState';
 import {
   ReactElement,
   RefObject,
@@ -61,7 +62,8 @@ function Picker<T extends object>(
   // We create the listbox layout in Picker and pass it to ListBoxBase below
   // so that the layout information can be cached even while the listbox is not mounted.
   let layout = useListBoxLayout();
-  let state = useSelectState(props);
+  let selectProps = props as unknown as AriaSelectProps<T>;
+  let state = useSelectState(selectProps);
   let {
     labelProps,
     triggerProps,
@@ -69,7 +71,7 @@ function Picker<T extends object>(
     menuProps,
     descriptionProps,
     errorMessageProps,
-  } = useSelect(props, state, triggerRef);
+  } = useSelect(selectProps, state, triggerRef);
   let isMobile = useIsMobileDevice();
 
   let isLoadingInitial = props.isLoading && state.collection.size === 0;

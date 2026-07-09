@@ -1,4 +1,4 @@
-import { Item } from '@react-stately/collections';
+import { Item } from 'react-stately/Item';
 import { ItemDropTarget, Selection } from '@react-types/shared';
 import { useReducer, useMemo, useState, useEffect, Key } from 'react';
 

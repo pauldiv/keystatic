@@ -1,4 +1,4 @@
-import { AriaCheckboxGroupProps } from '@react-aria/checkbox';
+import { AriaCheckboxGroupProps } from 'react-aria/useCheckboxGroup';
 import {
   DOMProps,
   InputBase,

@@ -1,4 +1,4 @@
-import { useLocalizedStringFormatter } from '@react-aria/i18n';
+import { useLocalizedStringFormatter } from 'react-aria/useLocalizedStringFormatter';
 import { gql } from '@ts-gql/tag/no-transform';
 import { useMemo, useState } from 'react';
 import { CombinedError, useMutation } from 'urql';

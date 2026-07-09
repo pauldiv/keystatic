@@ -1,4 +1,4 @@
-import { Item } from '@react-stately/collections';
+import { Item } from 'react-stately/Item';
 import { Combobox } from '@keystar/ui/combobox';
 import { useReducer, useMemo, useState, useEffect } from 'react';
 import { useSlugsInCollection } from '../../../app/useSlugsInCollection';

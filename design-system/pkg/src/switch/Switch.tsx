@@ -1,6 +1,6 @@
-import { useHover } from '@react-aria/interactions';
-import { useSwitch } from '@react-aria/switch';
-import { useToggleState } from '@react-stately/toggle';
+import { useHover } from 'react-aria/useHover';
+import { useSwitch } from 'react-aria/useSwitch';
+import { useToggleState } from 'react-stately/useToggleState';
 import { AriaSwitchProps } from '@react-types/switch';
 import {
   ForwardedRef,

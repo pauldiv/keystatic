@@ -18,18 +18,20 @@ export type {
 // necessary?
 export type {
   AriaModalOptions,
-  AriaModalOverlayProps,
-  AriaOverlayProps,
-  AriaPopoverProps,
-  AriaPositionProps,
   ModalAria,
-  ModalOverlayAria,
   ModalProviderAria,
-  OverlayAria,
-  OverlayTriggerAria,
-  PopoverAria,
+} from 'react-aria/private/overlays/useModal';
+export type { AriaOverlayProps, OverlayAria } from 'react-aria/useOverlay';
+export type {
+  AriaPositionProps,
   PositionAria,
-} from '@react-aria/overlays';
+} from 'react-aria/useOverlayPosition';
+export type {
+  AriaModalOverlayProps,
+  ModalOverlayAria,
+} from 'react-aria/useModalOverlay';
+export type { AriaPopoverProps, PopoverAria } from 'react-aria/usePopover';
+export type { OverlayTriggerAria } from 'react-aria/useOverlayTrigger';
 
 export type {
   Axis,

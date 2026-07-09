@@ -2,7 +2,7 @@ import { ReactElement, ReactNode } from 'react';
 import {
   AriaTooltipProps,
   TooltipTriggerProps as AriaTooltipTriggerProps,
-} from '@react-aria/tooltip';
+} from 'react-aria/useTooltipTrigger';
 import { PositionProps } from '@react-types/overlays';
 import { DOMProps } from '@react-types/shared';
 

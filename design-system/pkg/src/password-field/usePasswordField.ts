@@ -1,6 +1,6 @@
-import { useLocalizedStringFormatter } from '@react-aria/i18n';
-import { useTextField } from '@react-aria/textfield';
-import { useId } from '@react-aria/utils';
+import { useLocalizedStringFormatter } from 'react-aria/useLocalizedStringFormatter';
+import { useTextField } from 'react-aria/useTextField';
+import { useId } from 'react-aria/useId';
 import { AriaButtonProps } from '@react-types/button';
 import { RefObject } from 'react';
 

@@ -1,17 +1,25 @@
-import { useHover, usePress } from '@react-aria/interactions';
-import { useLocale } from '@react-aria/i18n';
-import { useTab, useTabList, useTabPanel } from '@react-aria/tabs';
+import { useHover } from 'react-aria/useHover';
+import { usePress } from 'react-aria/usePress';
+import { useLocale } from 'react-aria/I18nProvider';
 import {
-  filterDOMProps,
-  mergeProps,
-  useId,
-  useLayoutEffect,
-  useObjectRef,
-  useResizeObserver,
-} from '@react-aria/utils';
-import { ListCollection } from '@react-stately/list';
-import { useCollection } from '@react-stately/collections';
-import { TabListState, useTabListState } from '@react-stately/tabs';
+  AriaTabListOptions,
+  useTab,
+  useTabList,
+  useTabPanel,
+} from 'react-aria/useTabList';
+import { filterDOMProps } from 'react-aria/filterDOMProps';
+import { mergeProps } from 'react-aria/mergeProps';
+import { useId } from 'react-aria/useId';
+import { useLayoutEffect } from 'react-aria/private/utils/useLayoutEffect';
+import { useObjectRef } from 'react-aria/useObjectRef';
+import { useResizeObserver } from 'react-aria/private/utils/useResizeObserver';
+import { ListCollection } from 'react-stately/private/list/ListCollection';
+import { useCollection } from 'react-stately/private/collections/useCollection';
+import {
+  TabListState,
+  TabListStateOptions,
+  useTabListState,
+} from 'react-stately/useTabListState';
 import { DOMProps, Node, Orientation } from '@react-types/shared';
 import React, {
   CSSProperties,
@@ -472,11 +480,14 @@ export function TabList<T extends object>(props: TabListProps<T>) {
   const { selectedTab, collapsed, setTabListState } = tabState;
   const { tablistRef, wrapperRef } = refs;
   // Pass original Tab props but override children to create the collection.
-  const state = useTabListState({ ...tabProps, children: props.children });
+  const state = useTabListState({
+    ...tabProps,
+    children: props.children,
+  } as TabListStateOptions<T>);
 
   let styleProps = useStyleProps(props);
   const { tabListProps } = useTabList(
-    { ...tabProps, ...props },
+    { ...tabProps, ...props } as AriaTabListOptions<T>,
     state,
     tablistRef
   );

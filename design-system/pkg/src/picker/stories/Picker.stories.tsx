@@ -1,4 +1,4 @@
-import { useAsyncList } from '@react-stately/data';
+import { useAsyncList } from 'react-stately/useAsyncList';
 import { action } from '@keystar/ui-storybook';
 import { useState } from 'react';
 

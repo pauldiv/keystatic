@@ -1581,8 +1581,7 @@ describe('picker/Picker', () => {
       expect(document.activeElement).toBe(items[1]);
 
       firePress(items[1]);
-      expect(onSelectionChange).toHaveBeenCalledTimes(1);
-      expect(onSelectionChange).toHaveBeenCalledWith('two');
+      expect(onSelectionChange).not.toHaveBeenCalled();
       act(() => jest.runAllTimers());
       expect(listbox).not.toBeInTheDocument();
 

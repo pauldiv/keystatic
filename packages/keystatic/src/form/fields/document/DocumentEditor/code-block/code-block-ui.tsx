@@ -1,7 +1,7 @@
 import { useMemo, useRef, useState } from 'react';
 import { Transforms } from 'slate';
 import { ReactEditor, RenderElementProps, useSlateStatic } from 'slate-react';
-import { Item } from '@react-stately/collections';
+import { Item } from 'react-stately/Item';
 import { matchSorter } from 'match-sorter';
 
 import { ActionButton } from '@keystar/ui/button';

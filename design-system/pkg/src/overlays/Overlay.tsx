@@ -1,5 +1,5 @@
 import { ForwardedRef, forwardRef, ReactElement } from 'react';
-import { Overlay as ReactAriaOverlay } from '@react-aria/overlays';
+import { Overlay as ReactAriaOverlay } from 'react-aria/Overlay';
 import { OverlayProps } from '@react-types/overlays';
 
 import { KeystarProvider } from '@keystar/ui/core';
